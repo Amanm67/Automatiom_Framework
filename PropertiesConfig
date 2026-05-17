@@ -1,0 +1,11 @@
+#DataBase
+username=root
+password=Aman@123
+ip=//localhost:3306/chetu
+
+#url
+#Url=https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+Url=https://staging.osmnow.com/
+
+
+browser=Chrome

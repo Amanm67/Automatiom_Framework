@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="1" total="2" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-05-17T19:37:04 IST" name="Default suite" finished-at="2026-05-17T19:37:06 IST" duration-ms="1818">
+    <groups>
+    </groups>
+    <test started-at="2026-05-17T19:37:04 IST" name="Default test" finished-at="2026-05-17T19:37:06 IST" duration-ms="1818">
+      <class name="cbfx.web.Utils.DbConnections">
+        <test-method signature="befordb()[pri:0, instance:cbfx.web.Utils.DbConnections@206a70ef]" started-at="2026-05-17T19:37:04 IST" name="befordb" finished-at="2026-05-17T19:37:06 IST" duration-ms="1744" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- befordb -->
+      </class> <!-- cbfx.web.Utils.DbConnections -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
